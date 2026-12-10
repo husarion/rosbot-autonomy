@@ -1,5 +1,9 @@
 # rosbot-autonomy
 
+> [!IMPORTANT]
+> **Autonomy (navigation & mapping) is now included in the [`rosbot` snap](https://snapcraft.io/rosbot).**
+> This repository is no longer the recommended way to run autonomy on ROSbot.
+
 Autonomous navigation & mapping for ROSbot 2R / 2 PRO with RViz interface running on remote PC. Works over the Internet thanks to Husarnet VPN
 
 ![autonomy-result](https://github-readme-figures.s3.eu-central-1.amazonaws.com/rosbot/rosbot-autonomy/autonomy-result-rviz.gif)
